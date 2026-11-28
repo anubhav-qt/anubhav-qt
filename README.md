@@ -25,7 +25,7 @@ An immersive e-reader for books and manga. Free, no ads, no sign-up.
 
 It reads aloud with voices that run on your own device, and turns any book into an MP3 audiobook. Manga has its own shelf: search MangaDex and other sources in one place, keep chapters offline, and read panel by panel with a panel model I trained. Libraries open with a key instead of an account, and you can share them. Every book fills up with its own colour as you read.
 
-Runs on my ThinkPad behind a Cloudflare Tunnel, with Render and Supabase as the fallback, for $0 a month. Already serving over 6.6k users, and open to contributors.
+Already serving over 10k users, and open to contributors.
 
 [breader.site](https://breader.site) · [Repo](https://github.com/anubhav-qt/breader)
 
