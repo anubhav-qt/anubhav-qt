@@ -1,5 +1,7 @@
 ```text
 ┌────────────────────────────────────────────────────────────────────┐
+│  Software Engineer (Applied AI, Backend & Distributed Systems)     │
+│                                                                    │
 │  Generative AI Engineer Trainee @Precision Design & Engineering    │
 │  ML Engineer @Anthology, Polymath                                  │
 └────────────────────────────────────────────────────────────────────┘
